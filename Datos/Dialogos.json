@@ -1,0 +1,29 @@
+{
+	"inicio_npc1": {
+		"Parado! O que fazes aqui nestas terras?": {
+			"...":"OI",
+			"Estou apenas de passagem.": "Entendo... Muitos dizem isso antes de roubarem algo. Qual seu destino?",
+			"Não te interessa, saia da frente!": "Ora, um engraçadinho! Pois saiba que daqui ninguém passa sem autorização.",
+			"Não sei... estou perdido.": "Perdido? Você não me parece um camponês. Tome cuidado com os lobos adiante."
+		},
+		"Entendo... Muitos dizem isso antes de roubarem algo. Qual seu destino?": {
+			"Vou para a capital entregar uma carta.": "A capital está a dois dias de viagem. Siga sempre para o norte.",
+			"Isso não é da sua conta.": "Pois se não é da minha conta, também não é da minha conta o que os bandidos farão com você."
+		},
+		"Ora, um engraçadinho! Pois saiba que daqui ninguém passa sem autorização.": {
+			"E quem dá essa autorização?": "O Capitão da Guarda, que no momento está ocupado demais para falar com tipos como você.",
+			"Eu mesmo vou pegar essa autorização agora! [Lutar]": "#Combate"
+		},
+		"Perdido? Você não me parece um camponês. Tome cuidado com os lobos adiante.": {
+			"Obrigado pelo aviso, senhor.": "Vá com cautela. Que a luz te guie.",
+			"Eu sei me cuidar sozinho.": "Se você diz... Os lobos costumam gostar de gente confiante."
+		},
+		"A capital está a dois dias de viagem. Siga sempre para o norte.": {
+			"Obrigado. Adeus.": "#Fechar"
+		},
+		"Vá com cautela. Que a luz te guie.": {
+			"Adeus.": "#Fechar"
+		},
+		"OI":{"...":"#Fechar"}
+	}
+}

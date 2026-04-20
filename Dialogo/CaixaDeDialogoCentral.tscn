@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://dy5ib35d37qhk"]
+
+[ext_resource type="Texture2D" uid="uid://cgmyc1bbwpmi7" path="res://Imagens/DialogoCaixa.png" id="1_htkr1"]
+[ext_resource type="Script" uid="uid://dj1oxpp7e383g" path="res://Dialogo/CaixaDeDialogo.gd" id="1_wmgi7"]
+[ext_resource type="Texture2D" uid="uid://dxskgmhuw00dl" path="res://Imagens/DialogoCaixaOpcao1.png" id="3_84rne"]
+[ext_resource type="Texture2D" uid="uid://cbuxnka8vpcu7" path="res://Imagens/DialogoCaixaOpcao3.png" id="4_mvivn"]
+[ext_resource type="Texture2D" uid="uid://uuwqjfh5tx4g" path="res://Imagens/DialogoCaixaOpcao2.png" id="5_ks1gu"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hnvmb"]
+texture = ExtResource("3_84rne")
+texture_margin_left = 48.0
+texture_margin_top = 17.0
+texture_margin_right = 17.0
+texture_margin_bottom = 17.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xg3xs"]
+texture = ExtResource("4_mvivn")
+texture_margin_left = 48.0
+texture_margin_top = 17.0
+texture_margin_right = 17.0
+texture_margin_bottom = 17.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6ntnk"]
+texture = ExtResource("5_ks1gu")
+texture_margin_left = 48.0
+texture_margin_top = 17.0
+texture_margin_right = 17.0
+texture_margin_bottom = 17.0
+
+[node name="BoxDialogo" type="VBoxContainer" unique_id=912690336]
+texture_filter = 1
+texture_repeat = 1
+anchors_preset = -1
+anchor_right = 0.30100003
+anchor_bottom = 0.446
+offset_left = 418.0
+offset_top = 242.0
+offset_right = 418.24796
+offset_bottom = 241.992
+
+[node name="CaixaDeDialogo" type="MarginContainer" parent="." unique_id=352968709]
+texture_filter = 1
+layout_mode = 2
+script = ExtResource("1_wmgi7")
+
+[node name="Textura" type="NinePatchRect" parent="CaixaDeDialogo" unique_id=155467208]
+layout_mode = 2
+texture = ExtResource("1_htkr1")
+region_rect = Rect2(0, 0, 64, 64)
+patch_margin_left = 14
+patch_margin_top = 14
+patch_margin_right = 14
+patch_margin_bottom = 14
+
+[node name="CaixaTexto" type="MarginContainer" parent="CaixaDeDialogo" unique_id=229589447]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Texto" type="Label" parent="CaixaDeDialogo/CaixaTexto" unique_id=464783294]
+custom_minimum_size = Vector2(320, 32)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Timer1" type="Timer" parent="CaixaDeDialogo" unique_id=229437779]
+process_callback = 0
+wait_time = 0.025
+
+[node name="Timer2" type="Timer" parent="CaixaDeDialogo" unique_id=1842397865]
+process_callback = 0
+wait_time = 0.025
+
+[node name="Opcoes" type="MarginContainer" parent="." unique_id=1756798171]
+visible = false
+texture_filter = 1
+layout_mode = 2
+
+[node name="CaixaTexto" type="MarginContainer" parent="Opcoes" unique_id=2107682411]
+z_index = 1
+layout_mode = 2
+theme_override_constants/margin_left = 42
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Texto" type="Label" parent="Opcoes/CaixaTexto" unique_id=40786208]
+custom_minimum_size = Vector2(293, 32)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Button" type="Button" parent="Opcoes" unique_id=1751701091]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_hnvmb")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_xg3xs")
+theme_override_styles/hover = SubResource("StyleBoxTexture_6ntnk")
