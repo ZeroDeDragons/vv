@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://5d1uetcwnffi"]
+
+[ext_resource type="Script" uid="uid://dhmpluvolfpsv" path="res://Funcao_Personagem/Classe_Personagem/Personagem.gd" id="1_hjgn6"]
+[ext_resource type="Script" uid="uid://dd5ww1pwsv3xs" path="res://Funcao_Personagem/Controles/Camera/Camera.gd" id="2_ubfxe"]
+
+[node name="Cena_Inicial" type="Node2D"]
+
+[node name="Camera" type="Camera2D" parent="."]
+script = ExtResource("2_ubfxe")
+
+[node name="Personagem" type="CharacterBody2D" parent="."]
+script = ExtResource("1_hjgn6")
+jogador = true
+combate = false
+metadata/_custom_type_script = "uid://dhmpluvolfpsv"
