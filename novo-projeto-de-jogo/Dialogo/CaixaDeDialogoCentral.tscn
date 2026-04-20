@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://dy5ib35d37qhk"]
+
+[ext_resource type="Texture2D" uid="uid://cgmyc1bbwpmi7" path="res://Imagens/DialogoCaixa.png" id="1_htkr1"]
+[ext_resource type="Script" uid="uid://dj1oxpp7e383g" path="res://Dialogo/CaixaDeDialogo.gd" id="1_wmgi7"]
+[ext_resource type="Texture2D" uid="uid://cxsc3ymjbcdsa" path="res://Imagens/DialogoCaixaOpcao.png" id="3_bp1sn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmgi7"]
+atlas = ExtResource("3_bp1sn")
+region = Rect2(0, 0, 0, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bp1sn"]
+atlas = ExtResource("3_bp1sn")
+region = Rect2(0, 128, 0, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84rne"]
+atlas = ExtResource("3_bp1sn")
+region = Rect2(0, 64, 0, 64)
+
+[node name="BoxDialogo" type="VBoxContainer" unique_id=912690336]
+texture_filter = 1
+texture_repeat = 1
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CaixaDeDialogo" type="MarginContainer" parent="." unique_id=352968709]
+texture_filter = 1
+layout_mode = 2
+script = ExtResource("1_wmgi7")
+
+[node name="Textura" type="NinePatchRect" parent="CaixaDeDialogo" unique_id=155467208]
+layout_mode = 2
+texture = ExtResource("1_htkr1")
+region_rect = Rect2(0, 0, 64, 64)
+patch_margin_left = 14
+patch_margin_top = 14
+patch_margin_right = 14
+patch_margin_bottom = 14
+
+[node name="CaixaTexto" type="MarginContainer" parent="CaixaDeDialogo" unique_id=229589447]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Texto" type="Label" parent="CaixaDeDialogo/CaixaTexto" unique_id=464783294]
+custom_minimum_size = Vector2(320, 32)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+text = "Este é um texto consideravelmente mais longo, criado especificamente para forçar o sistema de UI a atingir a largura máxima permitida e começar a expandir o NinePatchRect verticalmente. Se tudo estiver configurado corretamente, o fundo deve acompanhar o crescimento sem distorcer as bordas."
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Opcoes" type="MarginContainer" parent="." unique_id=1756798171]
+texture_filter = 1
+layout_mode = 2
+script = ExtResource("1_wmgi7")
+
+[node name="CaixaTexto" type="MarginContainer" parent="Opcoes" unique_id=2107682411]
+layout_mode = 2
+theme_override_constants/margin_left = 42
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="Texto" type="Label" parent="Opcoes/CaixaTexto" unique_id=40786208]
+custom_minimum_size = Vector2(293, 32)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="Opcoes" unique_id=916521039]
+layout_mode = 2
+texture_normal = SubResource("AtlasTexture_wmgi7")
+texture_pressed = SubResource("AtlasTexture_bp1sn")
+texture_hover = SubResource("AtlasTexture_84rne")
+ignore_texture_size = true
+stretch_mode = 0
